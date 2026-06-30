@@ -1,7 +1,7 @@
 {
-  "name": "388-standards",
-  "version": "0.0.0",
-  "private": true,
+  "name": "@unimess/388-standards",
+  "version": "0.0.1",
+  "private": false,
   "type": "module",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"

@@ -2,12 +2,10 @@
 @import "tailwindcss";
 @import "tailwindcss-primeui";
 @theme {
-  --color-unimess-green: #002622;
-  --color-unimess-gray: #f1f4f5;
-  --color-unimess-tuerkis: #16d9b2;
-  --color-primary: #f1f4f5; /* Unimess Green */
-  --color-primary-contrast: #ffffff;
-  --color-surface-0: #002622; /* Unimess Gray */
+  --color-primary: #ff1930; /* Unimess Green */
+  --color-contrast: #ffffff;
+  --color-secondary:#08332f;
+  --color-surface: #002622; /* Unimess Gray */
   --color-accent: #16d9b2; /* Unimess Türkis */
 }
 
@@ -40,27 +38,38 @@
 
 /* Light */
 :root {
-    --p-primary-color: #fff;
-    --p-primary-contrast-color: var(--p-surface-0);
-    --p-primary-hover-color: var(--p-primary-600);
-    --p-primary-active-color: var(--p-primary-700);
-    --p-content-border-color: var(--p-surface-200);
-    --p-content-hover-background: var(--p-surface-50);
-    --p-content-hover-color: var(--p-surface-800);
-    --p-highlight-background: var(--p-primary-50);
-    --p-highlight-color: var(--p-primary-700);
-    --p-highlight-focus-background: var(--p-primary-100);
-    --p-highlight-focus-color: var(--p-primary-800);
-    --p-text-color: var(--p-surface-700);
-    --p-text-hover-color: var(--p-surface-800);
-    --p-text-muted-color: var(--p-surface-500);
-    --p-text-hover-muted-color: var(--p-surface-600);
+    --p-primary-color: var(--color-primary);
+    --p-primary-contrast-color: var(--color-contrast);
+    --p-primary-hover-color: var(--color-primary);
+    --p-primary-active-color: var(--color-primary);
+    --p-content-border-color: var(--color-surface);
+    --p-content-hover-background: var(--color-secondary);
+    --p-content-hover-color: var(--color-surface);
+    --p-highlight-background: var(--color-accent);
+    --p-highlight-color: var(--color-contrast);
+    --p-highlight-focus-background: var(--color-primary);
+    --p-highlight-focus-color: var(--color-primary);
+    --p-text-color: var(--color-secondary);
+    --p-text-hover-color: var(--color-secondary);
+    --p-text-muted-color: var(--color-secondary);
+    --p-text-hover-muted-color: var(--color-secondary);
 }
 
-@source inline("bg-{green,red,blue}-400");
-@source inline("bg-{unimess-green, unimess-gray, unimess-tuerkis}");
-@source inline("text-{unimess-green, unimess-gray, unimess-tuerkis}");
+@source inline("bg-{primary, secondary, accent, surface, contrast}");
+@source inline("text-{primary, secondary, accent, surface, contrast}");
 
 h1 {
   @apply text-2xl;
+}
+
+.button-sm {
+  @apply px-3 py-1.5 text-xs
+}
+
+.button-md {
+  @apply px-4 py-2 text-sm
+}
+
+.button-lg {
+  @apply px-5 py-2.5 text-base
 }
